@@ -1,0 +1,59 @@
+{
+    "class": "Invoice Document",
+    "description": "Schema for extracting key information from business invoices",
+    "definitions": {
+        "Invoice_Items": {
+            "properties": {
+                "product": {
+                    "type": "string",
+                    "inferenceType": "explicit",
+                    "instruction": "Product name or service description from the line item"
+                },
+                "price": {
+                    "type": "number",
+                    "inferenceType": "explicit",
+                    "instruction": "Unit price per item (excluding taxes)"
+                },
+                "quantity": {
+                    "type": "number",
+                    "inferenceType": "explicit",
+                    "instruction": "Number of units purchased"
+                }
+            }
+        }
+    },
+    "properties": {
+        "customer_name": {
+            "type": "string",
+            "inferenceType": "explicit",
+            "instruction": "Full name of the customer or bill-to party"
+        },
+        "company_name": {
+            "type": "string",
+            "inferenceType": "explicit",
+            "instruction": "Name of the company issuing the invoice (vendor/seller)"
+        },
+        "invoice_date": {
+            "type": "string",
+            "inferenceType": "explicit",
+            "instruction": "Date when the invoice was issued (any date format)"
+        },
+        "invoice_number": {
+            "type": "string",
+            "inferenceType": "explicit",
+            "instruction": "Unique invoice identifier or reference number"
+        },
+        "total": {
+            "type": "number",
+            "inferenceType": "explicit",
+            "instruction": "Final total amount due (including taxes and fees)"
+        },
+        "items": {
+            "type": "array",
+            "instruction": "List of all line items on the invoice",
+            "items": {
+                "$ref": "#/definitions/Invoice_Items"  
+            }
+        }
+    }
+}

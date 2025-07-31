@@ -1,0 +1,10 @@
+amazon_textract_textractor==1.8.3
+boto3==1.39.6
+ipython==8.12.3
+ipywidgets==8.1.5
+matplotlib==3.10.3
+numpy==2.3.1
+pandas==2.3.0
+Pillow==11.3.0
+pydantic[email]==2.11.7
+pypdfium2==4.25.0

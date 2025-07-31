@@ -1,0 +1,103 @@
+{
+    "class": "Accident Report",
+    "description": "European accident report form with multi-party information",
+    "definitions": {
+        "Insurance": {
+            "type": "object",
+            "properties": {
+                "policy_number": {
+                    "type": "string",
+                    "inferenceType": "explicit",
+                    "instruction": "Insurance policy number or contract ID"
+                },
+                "validity_date": {
+                    "type": "string",
+                    "inferenceType": "explicit",
+                    "instruction": "Policy expiration or validity end date"
+                }
+            }
+        },
+        "Driver": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "inferenceType": "explicit",
+                    "instruction": "Full name of the driver (first and last name)"
+                },
+                "date_of_birth": {
+                    "type": "string",
+                    "inferenceType": "explicit",
+                    "instruction": "Driver's birth date in any format"
+                },
+                "license_number": {
+                    "type": "string",
+                    "inferenceType": "explicit",
+                    "instruction": "Driving license number or ID"
+                }
+            }
+        },
+        "Damage": {
+            "type": "object",
+            "properties": {
+                "visible_damage": {
+                    "type": "string",
+                    "inferenceType": "explicit",
+                    "instruction": "Visible damage (11.)"
+                },
+                "other_remarks": {
+                    "type": "string",
+                    "inferenceType": "explicit",
+                    "instruction": "My notes (14.)"
+                }
+            }
+        }
+    },
+    "properties": {
+        "accident_date": {
+            "type": "string",
+            "inferenceType": "explicit",
+            "instruction": "Date when the accident occurred"
+        },
+        "location": {
+            "type": "string",
+            "inferenceType": "explicit",
+            "instruction": "Street address or location of the accident"
+        },
+        "country": {
+            "type": "string",
+            "inferenceType": "explicit",
+            "instruction": "Country where the accident took place"
+        },
+        "vehicle_a_driver": {
+            "type": "array",
+            "instruction": "Driver information for vehicle A",
+            "items": {"$ref": "#/definitions/Driver"}
+        },
+        "vehicle_a_insurance": {
+            "type": "array",
+            "instruction": "Insurance details for vehicle A",
+            "items": {"$ref": "#/definitions/Insurance"}
+        },
+        "vehicle_a_damage": {
+            "type": "array",
+            "instruction": "Damage information for vehicle A",
+            "items": {"$ref": "#/definitions/Damage"}
+        },
+        "vehicle_b_driver": {
+            "type": "array",
+            "instruction": "Driver information for vehicle B",
+            "items": {"$ref": "#/definitions/Driver"}
+        },
+        "vehicle_b_insurance": {
+            "type": "array",
+            "instruction": "Insurance details for vehicle B",
+            "items": {"$ref": "#/definitions/Insurance"}
+        },
+        "vehicle_b_damage": {
+            "type": "array",
+            "instruction": "Damage information for vehicle B",
+            "items": {"$ref": "#/definitions/Damage"}
+        }
+    }
+}
