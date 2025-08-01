@@ -28,9 +28,9 @@ This repository demonstrates three different approaches to Intelligent Document 
 
 ## Approaches
 
-### 1. Amazon Textract (`01-analyze-extract-with-textract.ipynb`)
+### 1. Amazon Textract ([`01-analyze-extract-with-textract.ipynb`](01-analyze-extract-with-textract.ipynb))
 
-Uses [Amazon Textract's](https://aws.amazon.com/textract/) OCR capabilities, particularly the expense analysis feature.
+Uses [Amazon Textract's](https://aws.amazon.com/textract/) OCR capabilities to automatically extract printed text, handwriting, layout elements, and data from documents.
 
 **Key Features**:
 
@@ -38,7 +38,7 @@ Uses [Amazon Textract's](https://aws.amazon.com/textract/) OCR capabilities, par
 - Custom entity extraction with Queries and Custom Queries
 - Specialized Domain APIs like the Analyze Expense API, Analyze ID API or Analyze Lending API, which are pre-trained for specific document types
 
-### 2. Amazon Bedrock Data Automation (`02-analyze-extract-with-bda.ipynb`)
+### 2. Amazon Bedrock Data Automation ([`02-analyze-extract-with-bda.ipynb`](02-analyze-extract-with-bda.ipynb))
 
 Leverages [Amazon Bedrock Data Automation](https://aws.amazon.com/bedrock/bda/) with custom blueprints for structured data extraction.
 
@@ -47,7 +47,7 @@ Leverages [Amazon Bedrock Data Automation](https://aws.amazon.com/bedrock/bda/) 
 - Managed service with built-in optimization
 - Custom schema definition through blueprints
 
-### 3. Vision LLM Approach (`03-analyze-extract-with-vision-llms.ipynb`)
+### 3. Vision LLM Approach ([`03-analyze-extract-with-vision-llms.ipynb`](03-analyze-extract-with-vision-llms.ipynb))
 
 Uses vision LLMs to process both text and image data from documents.
 
