@@ -88,3 +88,13 @@ See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more inform
 ## License
 
 This library is licensed under the MIT-0 License. See the LICENSE file.
+
+## Contributors
+### Authors
+- [Katja Philipp](https://github.com/ktj-ph)
+- [Jérôme Van Der Linden](https://github.com/jeromevdl)
+### Supporters
+- [Arlind Nocaj](https://github.com/ArlindNocaj)
+- [Rui Cardoso](https://github.com/rmncardoso)
+
+
